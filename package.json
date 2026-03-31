@@ -1,0 +1,19 @@
+{
+  "name": "ralph-jira",
+  "version": "0.1.0",
+  "description": "Ralph AI agent status panel for Jira",
+  "main": "src/index.js",
+  "scripts": {
+    "lint": "eslint src/",
+    "deploy": "forge deploy",
+    "install:app": "forge install"
+  },
+  "dependencies": {
+    "@forge/api": "^4.0.0",
+    "@forge/bridge": "^4.0.0",
+    "@forge/ui": "^2.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0"
+  }
+}

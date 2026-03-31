@@ -1,0 +1,37 @@
+modules:
+  jira:issuePanel:
+    - key: ralph-panel
+      title: Ralph
+      description: AI-powered feature development status
+      resource: main
+      resolver:
+        function: getPanelData
+      icon: https://raw.githubusercontent.com/frankvandennouland/ralph-jira/main/assets/ralph-icon.svg
+
+  jira:issueActivity:
+    - key: ralph-activity
+      title: Ralph Activity
+      resource: main
+      resolver:
+        function: getActivityData
+
+  trigger:
+    - key: on-issue-updated
+      function: onIssueUpdated
+      events:
+        - avi:jira:updated:issue
+
+permissions:
+  scopes:
+    - read:jira-work
+    - write:jira-work
+  external:
+    fetch:
+      backend:
+        - '*.tailc46834.ts.net'
+        - 'localhost'
+
+app:
+  id: ari:cloud:ecosystem::app/TBD
+  name: Ralph
+  description: AI-powered multi-agent feature development
